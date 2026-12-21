@@ -1,0 +1,15 @@
+{
+  "project": "/mnt/jiacheng/others/TW/ATAC",
+  "fastq_dir": "fastq",
+  "genome_fa": "/mnt/jiacheng/others/TW/ATAC/data/genome/mm39.fa",
+  "gtf": "data/annotation/gencode.vM39.annotation.gtf",
+  "blacklist": "data/blacklist/mm39-blacklist.bed",
+  "bowtie2_index_prefix": "data/genome/bowtie2_index/mm39",
+  "effective_genome_size": 2654621783,
+  "macs3_genome_size": "mm",
+  "threads": 16,
+  "mapq": 30,
+  "max_insert_size": 2000,
+  "trim_quality": 20,
+  "trim_length": 20
+}

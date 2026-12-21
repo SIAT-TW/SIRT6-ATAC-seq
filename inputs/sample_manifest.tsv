@@ -1,0 +1,13 @@
+sample	R1	R2
+8-1	/mnt/jiacheng/others/TW/ATAC/fastq/8-1_R1_001.fastq.gz	/mnt/jiacheng/others/TW/ATAC/fastq/8-1_R2_001.fastq.gz
+8-2	/mnt/jiacheng/others/TW/ATAC/fastq/8-2_R1_001.fastq.gz	/mnt/jiacheng/others/TW/ATAC/fastq/8-2_R2_001.fastq.gz
+8-3	/mnt/jiacheng/others/TW/ATAC/fastq/8-3_R1_001.fastq.gz	/mnt/jiacheng/others/TW/ATAC/fastq/8-3_R2_001.fastq.gz
+8N-1	/mnt/jiacheng/others/TW/ATAC/fastq/8N-1_R1_001.fastq.gz	/mnt/jiacheng/others/TW/ATAC/fastq/8N-1_R2_001.fastq.gz
+8N-2	/mnt/jiacheng/others/TW/ATAC/fastq/8N-2_R1_001.fastq.gz	/mnt/jiacheng/others/TW/ATAC/fastq/8N-2_R2_001.fastq.gz
+8N-3	/mnt/jiacheng/others/TW/ATAC/fastq/8N-3_R1_001.fastq.gz	/mnt/jiacheng/others/TW/ATAC/fastq/8N-3_R2_001.fastq.gz
+9-1	/mnt/jiacheng/others/TW/ATAC/fastq/9-1_R1_001.fastq.gz	/mnt/jiacheng/others/TW/ATAC/fastq/9-1_R2_001.fastq.gz
+9-2	/mnt/jiacheng/others/TW/ATAC/fastq/9-2_R1_001.fastq.gz	/mnt/jiacheng/others/TW/ATAC/fastq/9-2_R2_001.fastq.gz
+9-3	/mnt/jiacheng/others/TW/ATAC/fastq/9-3_R1_001.fastq.gz	/mnt/jiacheng/others/TW/ATAC/fastq/9-3_R2_001.fastq.gz
+9N-1	/mnt/jiacheng/others/TW/ATAC/fastq/9N-1_R1_001.fastq.gz	/mnt/jiacheng/others/TW/ATAC/fastq/9N-1_R2_001.fastq.gz
+9N-2	/mnt/jiacheng/others/TW/ATAC/fastq/9N-2_R1_001.fastq.gz	/mnt/jiacheng/others/TW/ATAC/fastq/9N-2_R2_001.fastq.gz
+9N-3	/mnt/jiacheng/others/TW/ATAC/fastq/9N-3_R1_001.fastq.gz	/mnt/jiacheng/others/TW/ATAC/fastq/9N-3_R2_001.fastq.gz
