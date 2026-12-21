@@ -4,8 +4,7 @@ This repository contains the scripts used for ATAC-seq processing and analysis, 
 
 ```text
 ATAC_FigureS7_S8_code/
-├── README.md      # Chinese documentation
-├── README.en.md   # English documentation
+├── README.md      # documentation
 ├── scripts/       # 17 workflow scripts and shared dependencies
 └── inputs/        # Configuration, sample metadata, and the historical target-function table
 ```
